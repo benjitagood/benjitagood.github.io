@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cerro Porteño</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Escudo_del_Club_Cerro_Porte%C3%B1o.svg/550px-Escudo_del_Club_Cerro_Porte%C3%B1o.svg.png" alt="Olimpia Logo" class="logo">
+            <h1>Cerro Porteño</h1>
+            <input type="text" placeholder="Buscar">
+            <button id="loginBtn" onclick="loginToggle()">Iniciar sesión</button>
+        </header>
+        <main>
+            <section class="definition">
+                <div class="word-card">
+                    <h2>Ciclón</h2>
+                    <p><span class="label">sustantivo</span></p>
+                    <p>Apodo histórico del Club Cerro Porteño, el club más popular del Paraguay.</p>
+                    <button class="like-btn" onclick="like(this, 'Ciclón')">1912 me gusta</button>
+                </div>
+                <div class="word-card">
+                    <h2>Hincha</h2>
+                    <p><span class="label">sustantivo</span></p>
+                    <p>La mejor hinchada del Pais.</p>
+                    <button class="like-btn" onclick="like(this, 'Hincha')">10000 me gusta</button>
+                </div>
+            </section>
+            <aside>
+                <div id="definitionBox">
+                    <p>¡El Diccionario Cerro Porteño es definido por TI!</p>
+                    <button id="addDefBtn" onclick="removeDefinition()">Agregar definición</button>
+                </div>
+            </aside>
+        </main>
+        <section class="gallery">
+            <h2>Últimos Logros</h2>
+            <div class="gallery-images">
+                <div class="gallery-item">
+                    <img src="https://www.ip.gov.py/ip/wp-content/uploads/2021/12/Cerro-Porteno.jpeg" alt="Clausura 2021">
+                    <p>Clausura 2021</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="2020.avif" alt="gallery-item">
+                    <p>Apertura 2020</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="clausura 2017.jpg" alt="Clausura 2017">
+                    <p>Clausura 2017</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="apertura 2015.jpg" alt="Apertura 2015">
+                    <p>Apertura 2015</p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2025 Cerro Porteño - Página creada para fines educativos</p>
+        </footer>
+    </div>
+    <div id="customModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <p id="modalText"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
